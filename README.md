@@ -5,30 +5,19 @@
 - ⚙️ Движок инференса: [Librenox/Yingmao](https://github.com/Librenox/Yingmao)
 - 📱 Приложение Android: [Librenox/Yingmao-Mobile](https://github.com/Librenox/Yingmao-Mobile)
 
-«Котик Мур» — не одна модель, а **конфигурируемая архитектура и семейство** (от 150M до MoE-моделей; дальше — длинный контекст, VL/видео). Размеры задаются конфигом (`model/config.py`, `configs/`), а не зашиты в код.
+«Котик Мур» — **конфигурируемая архитектура** (размер задаётся конфигом в `model/config.py` / `configs/`, а не зашит в код). Сейчас обучены и опубликованы две модели: **Котик Мур-150M** и **Котик Мур-1B**; новые размеры появятся по мере обучения.
 
 ## Архитектура «Котик Мур» (Mur)
 
 Гибридная decoder-only архитектура (все компоненты — в `model/mur.py`):
 
 - **Внимание**: чередование **GLA** (линейное внимание с затуханием, постоянная память — большинство слоёв) и **GQA** полного внимания (каждый `full_attention_interval`-й слой). Такой гибрид даёт длинный контекст без квадратичного роста KV-кэша.
-- **RoPE** θ=1e6, **QK-norm**, **RMSNorm**, **SwiGLU** FFN (опционально **MoE**: `ffn_type="moe"`, эксперты + общий эксперт, top-k).
+- **RoPE** θ=1e6, **QK-norm**, **RMSNorm**, **SwiGLU** FFN (архитектура также поддерживает MoE-FFN: `ffn_type="moe"`, но опубликованные модели — плотные).
 - **n-gram PLE** (per-layer embeddings по n-граммам) — «память» частых фраз, размер зависит от класса модели.
-- **MTP** (multi-token prediction головы) — опционально, ускоряет спекулятивное декодирование.
+- **MTP** (multi-token prediction головы) — опционально; у Котик Мур-1B есть (1 голова).
 - Масштабируется по размерам: hidden size, число слоёв/голов, tied/untied эмбеддинги, PLE-пресеты (SMALL/MEDIUM/LARGE).
 
-### Пресеты конфигурации
-
-| Пресет | Параметров | Особенности |
-|---|---|---|
-| `mur_150m` | ~150M | 14 слоёв, hidden 768, tied, PLE SMALL |
-| `mur_350m` | ~350M | 18 слоёв, hidden 1024, tied, PLE MEDIUM |
-| `mur_1b` | ~1,03 млрд (с MTP 1,09 млрд) | 18 слоёв, hidden 2048, 24/8 голов, tied, PLE SMALL, MTP |
-| `mur_1p5b` | ~1,5B | 26 слоёв, hidden 2048, untied, PLE LARGE |
-| `mur_moe_5b` | ~5B (≈1,7B активных) | MoE 16 экспертов, top-2, shared expert |
-| `mur_moe_10b` | ~10B (≈1,7B активных) | MoE 32 эксперта, top-2, shared expert |
-
-## Опубликованные модели (на сегодня)
+## Модели
 
 | Модель | Параметров | Контекст | SFT | Вес q8 `.mur` |
 |---|---|---|---|---|
@@ -50,7 +39,7 @@ data       тензоры, каждый выровнен на 64 байта
 
 Заголовок JSON: `format`, `version`, `arch` (`mur`), `name`, `config` (MurConfig), `tokenizer` (byte-BPE, vocab/merges, special tokens), `tensors` (name, dtype, shape, offset, nbytes).
 Типы тензоров: `q8_0` (блок 32: 32×int8 + f16 scale), `q4_0`, `f16`, `bf16`, `f32`.
-Формат одинаков для моделей любого размера и конфигурации (включая MoE).
+Формат одинаков для моделей любого размера и конфигурации.
 
 Конвертер: `scripts/export_ckpt_to_murpack.py` — из `ckpt_latest.pt` (обучающий чекпоинт) или `safetensors` в `.mur` (`--dtype q8|f16|f32`), с MTP-головой. Для обратной конвертации — `scripts/convert_mur_to_murpack.py`.
 
@@ -61,7 +50,7 @@ python3 scripts/export_ckpt_to_murpack.py ckpt_latest.pt \
 
 ## Код
 
-- `model/mur.py`, `model/config.py` — архитектура Mur (PyTorch, pure PyTorch для AMD ROCm/CPU/CUDA) и пресеты размеров.
+- `model/mur.py`, `model/config.py` — архитектура Mur (PyTorch, pure PyTorch для AMD ROCm/CPU/CUDA) и конфигурация размеров.
 - `configs/` — конфиги моделей (`mur_150m.json`, `mur_1b.json`).
 - `scripts/` — экспорт/конвертация `.mur`.
 - `benchmarks/` — результаты бенчмарков (Mur-150M, сравнение SFT-проходов Mur-1B).
