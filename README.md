@@ -3,7 +3,7 @@
 Открытая русскоязычная **серия** компактных LLM **«Котик Мур»** от **Librenox** и собственный формат **`.mur` (MurPack)**.
 
 - ⚙️ Движок инференса: [Librenox/yingmao](https://github.com/Librenox/yingmao)
-- 📱 Приложение Android: [Librenox/kotik-mur](https://github.com/Librenox/kotik-mur)
+- 📱 Приложение Android: [Librenox/Yingmao-Mobile](https://github.com/Librenox/Yingmao-Mobile)
 
 «Котик Мур» — не одна модель, а **конфигурируемая архитектура и семейство** (от 150M до MoE-моделей; дальше — длинный контекст, VL/видео). Размеры задаются конфигом (`model/config.py`, `configs/`), а не зашиты в код.
 
