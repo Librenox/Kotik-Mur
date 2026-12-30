@@ -86,38 +86,6 @@ PRESETS = {
         intermediate_size=2048, linear_attention_heads=12, linear_head_dim=64,
         tie_word_embeddings=True, ngram_ple=dict(PLE_SMALL),
     ),
-    # ~350M, tied, local / short rental
-    "mur_350m": MurConfig(
-        vocab_size=65536, hidden_size=1024, num_hidden_layers=18,
-        num_attention_heads=16, num_key_value_heads=4, head_dim=64,
-        intermediate_size=2816, linear_attention_heads=16, linear_head_dim=64,
-        tie_word_embeddings=True, ngram_ple=dict(PLE_MEDIUM),
-    ),
-    # ~1.5B, untied, needs rental (or distillation)
-    "mur_1p5b": MurConfig(
-        vocab_size=65536, hidden_size=2048, num_hidden_layers=26,
-        num_attention_heads=16, num_key_value_heads=4, head_dim=128,
-        intermediate_size=4608, linear_attention_heads=16, linear_head_dim=128,
-        tie_word_embeddings=False, ngram_ple=dict(PLE_LARGE),
-    ),
-    # ~5B MoE, ~1.7B active
-    "mur_moe_5b": MurConfig(
-        vocab_size=65536, hidden_size=2048, num_hidden_layers=24,
-        num_attention_heads=16, num_key_value_heads=4, head_dim=128,
-        intermediate_size=5632, linear_attention_heads=16, linear_head_dim=128,
-        tie_word_embeddings=False, ngram_ple=dict(PLE_LARGE),
-        ffn_type="moe", moe_num_experts=16, moe_top_k=2,
-        moe_intermediate_size=1536, moe_shared_intermediate_size=1536,
-    ),
-    # 10B MoE, ~1.7B active
-    "mur_moe_10b": MurConfig(
-        vocab_size=65536, hidden_size=2560, num_hidden_layers=32,
-        num_attention_heads=20, num_key_value_heads=4, head_dim=128,
-        intermediate_size=5632, linear_attention_heads=20, linear_head_dim=128,
-        tie_word_embeddings=False, ngram_ple=dict(PLE_LARGE),
-        ffn_type="moe", moe_num_experts=32, moe_top_k=2,
-        moe_intermediate_size=1024, moe_shared_intermediate_size=1536,
-    ),
 }
 
 
