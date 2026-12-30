@@ -62,9 +62,12 @@ python3 scripts/export_ckpt_to_murpack.py ckpt_latest.pt \
 
 ## Веса
 
-- **Котик Мур-1B SFT v5 (q8 `.mur`)**: https://www.kaggle.com/datasets/mrkashak/mur-1b-sft-v5-q8-mur
-- **Котик Мур-1B SFT v5 safetensors**: https://www.kaggle.com/datasets/mrkashak/mur-1b-sft-v5
-- Hugging Face: скоро.
+- **Hugging Face**:
+  - [Librenox/Kotik-Mur-1B](https://huggingface.co/Librenox/Kotik-Mur-1B) — `mur-1b-sft-v5-q8.mur` (1,16 ГБ) + конфиг/токенизатор/лицензия;
+  - [Librenox/Kotik-Mur-150M](https://huggingface.co/Librenox/Kotik-Mur-150M) — `mur-150m-final-q8.mur` (162 МБ) + конфиг/токенизатор/лицензия.
+- **Kaggle**:
+  - Котик Мур-1B SFT v5 (q8 `.mur`): https://www.kaggle.com/datasets/mrkashak/mur-1b-sft-v5-q8-mur
+  - Котик Мур-1B SFT v5 safetensors: https://www.kaggle.com/datasets/mrkashak/mur-1b-sft-v5
 
 ## Лицензия
 
