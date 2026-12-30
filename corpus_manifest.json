@@ -1,0 +1,3166 @@
+{
+ "tokenizer": "mur_bpe_64k",
+ "eos_id": 2,
+ "sources": {
+  "simplewiki_en": {
+   "files": {
+    "A_corpus_text_en_simplewiki-00001.jsonl.u16": {
+     "in_tokens": 42920383,
+     "in_docs": 98690,
+     "out_tokens": 28767574,
+     "out_docs": 62131,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 36449,
+      "spaces": 0,
+      "loop": 0,
+      "dup": 0,
+      "symbols": 110
+     }
+    },
+    "A_corpus_text_en_simplewiki-00002.jsonl.u16": {
+     "in_tokens": 12739871,
+     "in_docs": 33973,
+     "out_tokens": 8418848,
+     "out_docs": 21405,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 12524,
+      "spaces": 0,
+      "loop": 0,
+      "dup": 1,
+      "symbols": 43
+     }
+    }
+   },
+   "in_tokens": 55660254,
+   "out_tokens": 37186422,
+   "in_docs": 132663,
+   "out_docs": 83536
+  },
+  "fineweb2_ru": {
+   "files": {
+    "data_rus_Cyrl_train_000_00000.parquet.u16": {
+     "in_tokens": 1323010418,
+     "in_docs": 1285582,
+     "out_tokens": 1255215466,
+     "out_docs": 1186322,
+     "dropped": {
+      "short": 4,
+      "bad": 0,
+      "letters": 0,
+      "digits": 99206,
+      "spaces": 0,
+      "loop": 0,
+      "dup": 0,
+      "symbols": 50
+     }
+    },
+    "data_rus_Cyrl_train_000_00001.parquet.u16": {
+     "in_tokens": 1325316429,
+     "in_docs": 1288791,
+     "out_tokens": 1255797788,
+     "out_docs": 1188630,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 100093,
+      "spaces": 0,
+      "loop": 1,
+      "dup": 8,
+      "symbols": 59
+     }
+    },
+    "data_rus_Cyrl_train_000_00002.parquet.u16": {
+     "in_tokens": 1318360937,
+     "in_docs": 1285394,
+     "out_tokens": 1249796591,
+     "out_docs": 1184943,
+     "dropped": {
+      "short": 3,
+      "bad": 0,
+      "letters": 0,
+      "digits": 100372,
+      "spaces": 0,
+      "loop": 1,
+      "dup": 12,
+      "symbols": 63
+     }
+    },
+    "data_rus_Cyrl_train_000_00003.parquet.u16": {
+     "in_tokens": 1323716274,
+     "in_docs": 1287895,
+     "out_tokens": 1254321597,
+     "out_docs": 1187416,
+     "dropped": {
+      "short": 2,
+      "bad": 0,
+      "letters": 0,
+      "digits": 100376,
+      "spaces": 0,
+      "loop": 1,
+      "dup": 26,
+      "symbols": 74
+     }
+    }
+   },
+   "in_tokens": 5290404058,
+   "out_tokens": 5015131442,
+   "in_docs": 5147662,
+   "out_docs": 4747311
+  },
+  "wiki_ru": {
+   "files": {
+    "A_corpus_text_ruwiki-00001.jsonl.u16": {
+     "in_tokens": 23860092,
+     "in_docs": 8562,
+     "out_tokens": 16051966,
+     "out_docs": 5632,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 2850,
+      "spaces": 0,
+      "loop": 0,
+      "dup": 0,
+      "symbols": 80
+     }
+    },
+    "A_corpus_text_ruwiki-00002.jsonl.u16": {
+     "in_tokens": 23731505,
+     "in_docs": 12257,
+     "out_tokens": 16156863,
+     "out_docs": 7812,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 4384,
+      "spaces": 0,
+      "loop": 0,
+      "dup": 0,
+      "symbols": 61
+     }
+    },
+    "A_corpus_text_ruwiki-00003.jsonl.u16": {
+     "in_tokens": 23436048,
+     "in_docs": 13599,
+     "out_tokens": 16829059,
+     "out_docs": 9692,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 3834,
+      "spaces": 0,
+      "loop": 0,
+      "dup": 0,
+      "symbols": 73
+     }
+    },
+    "A_corpus_text_ruwiki-00004.jsonl.u16": {
+     "in_tokens": 23691302,
+     "in_docs": 14202,
+     "out_tokens": 16344920,
+     "out_docs": 9732,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 4381,
+      "spaces": 0,
+      "loop": 0,
+      "dup": 0,
+      "symbols": 89
+     }
+    },
+    "A_corpus_text_ruwiki-00005.jsonl.u16": {
+     "in_tokens": 23732378,
+     "in_docs": 17258,
+     "out_tokens": 15126934,
+     "out_docs": 9370,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 7718,
+      "spaces": 0,
+      "loop": 0,
+      "dup": 0,
+      "symbols": 170
+     }
+    },
+    "A_corpus_text_ruwiki-00006.jsonl.u16": {
+     "in_tokens": 23555620,
+     "in_docs": 16462,
+     "out_tokens": 14897351,
+     "out_docs": 10184,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 6182,
+      "spaces": 0,
+      "loop": 0,
+      "dup": 0,
+      "symbols": 96
+     }
+    },
+    "A_corpus_text_ruwiki-00007.jsonl.u16": {
+     "in_tokens": 23598623,
+     "in_docs": 23202,
+     "out_tokens": 13683659,
+     "out_docs": 10410,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 12697,
+      "spaces": 0,
+      "loop": 0,
+      "dup": 0,
+      "symbols": 95
+     }
+    },
+    "A_corpus_text_ruwiki-00008.jsonl.u16": {
+     "in_tokens": 23659423,
+     "in_docs": 20633,
+     "out_tokens": 13633912,
+     "out_docs": 11109,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 9423,
+      "spaces": 0,
+      "loop": 0,
+      "dup": 0,
+      "symbols": 101
+     }
+    },
+    "A_corpus_text_ruwiki-00009.jsonl.u16": {
+     "in_tokens": 23804955,
+     "in_docs": 21332,
+     "out_tokens": 13731834,
+     "out_docs": 11883,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 9341,
+      "spaces": 0,
+      "loop": 0,
+      "dup": 0,
+      "symbols": 108
+     }
+    },
+    "A_corpus_text_ruwiki-00010.jsonl.u16": {
+     "in_tokens": 23548383,
+     "in_docs": 28245,
+     "out_tokens": 13746660,
+     "out_docs": 16861,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 11300,
+      "spaces": 0,
+      "loop": 0,
+      "dup": 0,
+      "symbols": 84
+     }
+    },
+    "A_corpus_text_ruwiki-00011.jsonl.u16": {
+     "in_tokens": 23812924,
+     "in_docs": 31609,
+     "out_tokens": 13085769,
+     "out_docs": 15573,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 15901,
+      "spaces": 0,
+      "loop": 0,
+      "dup": 0,
+      "symbols": 135
+     }
+    },
+    "A_corpus_text_ruwiki-00012.jsonl.u16": {
+     "in_tokens": 23443488,
+     "in_docs": 24543,
+     "out_tokens": 13747922,
+     "out_docs": 13390,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 11072,
+      "spaces": 0,
+      "loop": 1,
+      "dup": 1,
+      "symbols": 79
+     }
+    },
+    "A_corpus_text_ruwiki-00013.jsonl.u16": {
+     "in_tokens": 23092174,
+     "in_docs": 26197,
+     "out_tokens": 13320163,
+     "out_docs": 13545,
+     "dropped": {
+      "short": 1,
+      "bad": 0,
+      "letters": 0,
+      "digits": 12576,
+      "spaces": 0,
+      "loop": 0,
+      "dup": 0,
+      "symbols": 75
+     }
+    },
+    "A_corpus_text_ruwiki-00014.jsonl.u16": {
+     "in_tokens": 22616327,
+     "in_docs": 30899,
+     "out_tokens": 12796581,
+     "out_docs": 13966,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 16848,
+      "spaces": 0,
+      "loop": 0,
+      "dup": 0,
+      "symbols": 85
+     }
+    },
+    "A_corpus_text_ruwiki-00015.jsonl.u16": {
+     "in_tokens": 22620924,
+     "in_docs": 28909,
+     "out_tokens": 13441142,
+     "out_docs": 15968,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 12824,
+      "spaces": 0,
+      "loop": 1,
+      "dup": 0,
+      "symbols": 116
+     }
+    },
+    "A_corpus_text_ruwiki-00016.jsonl.u16": {
+     "in_tokens": 21730513,
+     "in_docs": 28788,
+     "out_tokens": 12789690,
+     "out_docs": 16550,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 12114,
+      "spaces": 0,
+      "loop": 2,
+      "dup": 0,
+      "symbols": 122
+     }
+    },
+    "A_corpus_text_ruwiki-00017.jsonl.u16": {
+     "in_tokens": 22261026,
+     "in_docs": 29902,
+     "out_tokens": 12532455,
+     "out_docs": 16409,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 13401,
+      "spaces": 0,
+      "loop": 0,
+      "dup": 0,
+      "symbols": 92
+     }
+    },
+    "A_corpus_text_ruwiki-00018.jsonl.u16": {
+     "in_tokens": 22422958,
+     "in_docs": 36208,
+     "out_tokens": 12100187,
+     "out_docs": 17556,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 18201,
+      "spaces": 0,
+      "loop": 0,
+      "dup": 0,
+      "symbols": 451
+     }
+    },
+    "A_corpus_text_ruwiki-00019.jsonl.u16": {
+     "in_tokens": 22901715,
+     "in_docs": 36234,
+     "out_tokens": 11828874,
+     "out_docs": 17470,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 18686,
+      "spaces": 0,
+      "loop": 0,
+      "dup": 0,
+      "symbols": 78
+     }
+    },
+    "A_corpus_text_ruwiki-00020.jsonl.u16": {
+     "in_tokens": 22990368,
+     "in_docs": 35064,
+     "out_tokens": 12401498,
+     "out_docs": 17071,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 17894,
+      "spaces": 0,
+      "loop": 0,
+      "dup": 0,
+      "symbols": 99
+     }
+    },
+    "A_corpus_text_ruwiki-00021.jsonl.u16": {
+     "in_tokens": 22540842,
+     "in_docs": 33382,
+     "out_tokens": 12242966,
+     "out_docs": 16388,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 16871,
+      "spaces": 0,
+      "loop": 1,
+      "dup": 0,
+      "symbols": 122
+     }
+    },
+    "A_corpus_text_ruwiki-00022.jsonl.u16": {
+     "in_tokens": 22416481,
+     "in_docs": 32506,
+     "out_tokens": 12151182,
+     "out_docs": 16683,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 15659,
+      "spaces": 0,
+      "loop": 0,
+      "dup": 0,
+      "symbols": 164
+     }
+    },
+    "A_corpus_text_ruwiki-00023.jsonl.u16": {
+     "in_tokens": 22785342,
+     "in_docs": 36982,
+     "out_tokens": 11986900,
+     "out_docs": 18544,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 18290,
+      "spaces": 0,
+      "loop": 0,
+      "dup": 0,
+      "symbols": 148
+     }
+    },
+    "A_corpus_text_ruwiki-00024.jsonl.u16": {
+     "in_tokens": 22452441,
+     "in_docs": 35648,
+     "out_tokens": 11182148,
+     "out_docs": 16357,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 19162,
+      "spaces": 0,
+      "loop": 0,
+      "dup": 0,
+      "symbols": 129
+     }
+    },
+    "A_corpus_text_ruwiki-00025.jsonl.u16": {
+     "in_tokens": 22232850,
+     "in_docs": 35964,
+     "out_tokens": 10787917,
+     "out_docs": 15373,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 20486,
+      "spaces": 0,
+      "loop": 0,
+      "dup": 0,
+      "symbols": 105
+     }
+    },
+    "A_corpus_text_ruwiki-00026.jsonl.u16": {
+     "in_tokens": 22471766,
+     "in_docs": 35745,
+     "out_tokens": 11259179,
+     "out_docs": 15674,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 19956,
+      "spaces": 0,
+      "loop": 0,
+      "dup": 1,
+      "symbols": 114
+     }
+    },
+    "A_corpus_text_ruwiki-00027.jsonl.u16": {
+     "in_tokens": 22479433,
+     "in_docs": 34965,
+     "out_tokens": 10847215,
+     "out_docs": 14897,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 19965,
+      "spaces": 0,
+      "loop": 0,
+      "dup": 0,
+      "symbols": 103
+     }
+    },
+    "A_corpus_text_ruwiki-00028.jsonl.u16": {
+     "in_tokens": 22107803,
+     "in_docs": 34275,
+     "out_tokens": 10580412,
+     "out_docs": 14589,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 19581,
+      "spaces": 0,
+      "loop": 0,
+      "dup": 0,
+      "symbols": 105
+     }
+    },
+    "A_corpus_text_ruwiki-00029.jsonl.u16": {
+     "in_tokens": 21808619,
+     "in_docs": 35589,
+     "out_tokens": 10920175,
+     "out_docs": 16385,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 19113,
+      "spaces": 0,
+      "loop": 0,
+      "dup": 0,
+      "symbols": 91
+     }
+    },
+    "A_corpus_text_ruwiki-00030.jsonl.u16": {
+     "in_tokens": 21840503,
+     "in_docs": 33793,
+     "out_tokens": 11052656,
+     "out_docs": 15826,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 17868,
+      "spaces": 0,
+      "loop": 0,
+      "dup": 0,
+      "symbols": 99
+     }
+    },
+    "A_corpus_text_ruwiki-00031.jsonl.u16": {
+     "in_tokens": 22310672,
+     "in_docs": 35065,
+     "out_tokens": 10909568,
+     "out_docs": 15051,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 19937,
+      "spaces": 0,
+      "loop": 0,
+      "dup": 0,
+      "symbols": 77
+     }
+    },
+    "A_corpus_text_ruwiki-00032.jsonl.u16": {
+     "in_tokens": 22503009,
+     "in_docs": 32640,
+     "out_tokens": 11593430,
+     "out_docs": 14819,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 17721,
+      "spaces": 0,
+      "loop": 0,
+      "dup": 0,
+      "symbols": 100
+     }
+    },
+    "A_corpus_text_ruwiki-00033.jsonl.u16": {
+     "in_tokens": 21963799,
+     "in_docs": 34943,
+     "out_tokens": 11246205,
+     "out_docs": 15936,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 18919,
+      "spaces": 0,
+      "loop": 0,
+      "dup": 1,
+      "symbols": 87
+     }
+    },
+    "A_corpus_text_ruwiki-00034.jsonl.u16": {
+     "in_tokens": 21986481,
+     "in_docs": 34116,
+     "out_tokens": 10380714,
+     "out_docs": 14354,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 19640,
+      "spaces": 0,
+      "loop": 0,
+      "dup": 0,
+      "symbols": 122
+     }
+    },
+    "A_corpus_text_ruwiki-00035.jsonl.u16": {
+     "in_tokens": 22382024,
+     "in_docs": 34967,
+     "out_tokens": 11241675,
+     "out_docs": 15805,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 19053,
+      "spaces": 0,
+      "loop": 0,
+      "dup": 0,
+      "symbols": 109
+     }
+    },
+    "A_corpus_text_ruwiki-00036.jsonl.u16": {
+     "in_tokens": 22122986,
+     "in_docs": 32562,
+     "out_tokens": 11733841,
+     "out_docs": 15409,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 17055,
+      "spaces": 0,
+      "loop": 0,
+      "dup": 0,
+      "symbols": 98
+     }
+    },
+    "A_corpus_text_ruwiki-00037.jsonl.u16": {
+     "in_tokens": 22260200,
+     "in_docs": 35890,
+     "out_tokens": 11541734,
+     "out_docs": 15811,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 20025,
+      "spaces": 0,
+      "loop": 0,
+      "dup": 0,
+      "symbols": 54
+     }
+    },
+    "A_corpus_text_ruwiki-00038.jsonl.u16": {
+     "in_tokens": 22312544,
+     "in_docs": 38860,
+     "out_tokens": 10772171,
+     "out_docs": 14740,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 24058,
+      "spaces": 0,
+      "loop": 0,
+      "dup": 0,
+      "symbols": 62
+     }
+    },
+    "A_corpus_text_ruwiki-00039.jsonl.u16": {
+     "in_tokens": 22356972,
+     "in_docs": 38881,
+     "out_tokens": 10777490,
+     "out_docs": 14745,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 24061,
+      "spaces": 0,
+      "loop": 0,
+      "dup": 0,
+      "symbols": 75
+     }
+    },
+    "A_corpus_text_ruwiki-00040.jsonl.u16": {
+     "in_tokens": 22155638,
+     "in_docs": 39479,
+     "out_tokens": 10895542,
+     "out_docs": 14927,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 24496,
+      "spaces": 0,
+      "loop": 0,
+      "dup": 0,
+      "symbols": 56
+     }
+    },
+    "A_corpus_text_ruwiki-00041.jsonl.u16": {
+     "in_tokens": 22214732,
+     "in_docs": 43472,
+     "out_tokens": 11213052,
+     "out_docs": 16783,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 26635,
+      "spaces": 0,
+      "loop": 0,
+      "dup": 0,
+      "symbols": 54
+     }
+    },
+    "A_corpus_text_ruwiki-00042.jsonl.u16": {
+     "in_tokens": 22310238,
+     "in_docs": 43884,
+     "out_tokens": 11479640,
+     "out_docs": 16458,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 27367,
+      "spaces": 0,
+      "loop": 0,
+      "dup": 0,
+      "symbols": 59
+     }
+    },
+    "A_corpus_text_ruwiki-00043.jsonl.u16": {
+     "in_tokens": 22025144,
+     "in_docs": 41217,
+     "out_tokens": 12167150,
+     "out_docs": 20023,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 21114,
+      "spaces": 0,
+      "loop": 0,
+      "dup": 0,
+      "symbols": 80
+     }
+    },
+    "A_corpus_text_ruwiki-00044.jsonl.u16": {
+     "in_tokens": 22024011,
+     "in_docs": 37368,
+     "out_tokens": 11191886,
+     "out_docs": 15554,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 21749,
+      "spaces": 0,
+      "loop": 0,
+      "dup": 0,
+      "symbols": 65
+     }
+    },
+    "A_corpus_text_ruwiki-00045.jsonl.u16": {
+     "in_tokens": 21685236,
+     "in_docs": 36276,
+     "out_tokens": 11965177,
+     "out_docs": 16082,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 20139,
+      "spaces": 0,
+      "loop": 0,
+      "dup": 0,
+      "symbols": 55
+     }
+    },
+    "A_corpus_text_ruwiki-00046.jsonl.u16": {
+     "in_tokens": 21905432,
+     "in_docs": 33527,
+     "out_tokens": 13542424,
+     "out_docs": 17399,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 16089,
+      "spaces": 0,
+      "loop": 0,
+      "dup": 1,
+      "symbols": 38
+     }
+    },
+    "A_corpus_text_ruwiki-00047.jsonl.u16": {
+     "in_tokens": 13254528,
+     "in_docs": 19566,
+     "out_tokens": 8177583,
+     "out_docs": 10721,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 8822,
+      "spaces": 0,
+      "loop": 0,
+      "dup": 0,
+      "symbols": 23
+     }
+    }
+   },
+   "in_tokens": 1055420472,
+   "out_tokens": 582087471,
+   "in_docs": 1445667,
+   "out_docs": 685516
+  },
+  "wikisource_ru": {
+   "files": {
+    "A_corpus_text_ruwikisource-00001.jsonl.u16": {
+     "in_tokens": 20460807,
+     "in_docs": 7048,
+     "out_tokens": 19581892,
+     "out_docs": 6281,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 710,
+      "spaces": 0,
+      "loop": 0,
+      "dup": 0,
+      "symbols": 57
+     }
+    },
+    "A_corpus_text_ruwikisource-00002.jsonl.u16": {
+     "in_tokens": 8441614,
+     "in_docs": 2589,
+     "out_tokens": 8277717,
+     "out_docs": 2503,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 77,
+      "spaces": 0,
+      "loop": 0,
+      "dup": 0,
+      "symbols": 9
+     }
+    },
+    "A_corpus_text_ruwikisource-00003.jsonl.u16": {
+     "in_tokens": 11217722,
+     "in_docs": 4371,
+     "out_tokens": 10683076,
+     "out_docs": 4127,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 228,
+      "spaces": 0,
+      "loop": 0,
+      "dup": 2,
+      "symbols": 14
+     }
+    },
+    "A_corpus_text_ruwikisource-00004.jsonl.u16": {
+     "in_tokens": 5112493,
+     "in_docs": 1338,
+     "out_tokens": 4979704,
+     "out_docs": 1210,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 121,
+      "spaces": 0,
+      "loop": 0,
+      "dup": 1,
+      "symbols": 6
+     }
+    },
+    "A_corpus_text_ruwikisource-00005.jsonl.u16": {
+     "in_tokens": 10819961,
+     "in_docs": 5148,
+     "out_tokens": 10097666,
+     "out_docs": 3232,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 1903,
+      "spaces": 0,
+      "loop": 0,
+      "dup": 1,
+      "symbols": 12
+     }
+    },
+    "A_corpus_text_ruwikisource-00006.jsonl.u16": {
+     "in_tokens": 15699090,
+     "in_docs": 8016,
+     "out_tokens": 14586421,
+     "out_docs": 6699,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 1246,
+      "spaces": 0,
+      "loop": 0,
+      "dup": 3,
+      "symbols": 68
+     }
+    },
+    "A_corpus_text_ruwikisource-00007.jsonl.u16": {
+     "in_tokens": 8952401,
+     "in_docs": 3278,
+     "out_tokens": 8304041,
+     "out_docs": 2742,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 502,
+      "spaces": 0,
+      "loop": 0,
+      "dup": 0,
+      "symbols": 34
+     }
+    },
+    "A_corpus_text_ruwikisource-00008.jsonl.u16": {
+     "in_tokens": 18950188,
+     "in_docs": 14731,
+     "out_tokens": 17131294,
+     "out_docs": 10009,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 4638,
+      "spaces": 0,
+      "loop": 0,
+      "dup": 1,
+      "symbols": 83
+     }
+    },
+    "A_corpus_text_ruwikisource-00009.jsonl.u16": {
+     "in_tokens": 22714508,
+     "in_docs": 4571,
+     "out_tokens": 22421896,
+     "out_docs": 4196,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 367,
+      "spaces": 0,
+      "loop": 0,
+      "dup": 0,
+      "symbols": 8
+     }
+    },
+    "A_corpus_text_ruwikisource-00010.jsonl.u16": {
+     "in_tokens": 16508100,
+     "in_docs": 2663,
+     "out_tokens": 15779266,
+     "out_docs": 2268,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 358,
+      "spaces": 0,
+      "loop": 0,
+      "dup": 2,
+      "symbols": 35
+     }
+    },
+    "A_corpus_text_ruwikisource-00011.jsonl.u16": {
+     "in_tokens": 17141848,
+     "in_docs": 1339,
+     "out_tokens": 16994901,
+     "out_docs": 1308,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 29,
+      "spaces": 0,
+      "loop": 0,
+      "dup": 0,
+      "symbols": 2
+     }
+    },
+    "A_corpus_text_ruwikisource-00012.jsonl.u16": {
+     "in_tokens": 16844291,
+     "in_docs": 922,
+     "out_tokens": 16497800,
+     "out_docs": 895,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 21,
+      "spaces": 0,
+      "loop": 0,
+      "dup": 0,
+      "symbols": 6
+     }
+    },
+    "A_corpus_text_ruwikisource-00013.jsonl.u16": {
+     "in_tokens": 16060671,
+     "in_docs": 836,
+     "out_tokens": 15984132,
+     "out_docs": 812,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 23,
+      "spaces": 0,
+      "loop": 0,
+      "dup": 0,
+      "symbols": 1
+     }
+    },
+    "A_corpus_text_ruwikisource-00014.jsonl.u16": {
+     "in_tokens": 21117425,
+     "in_docs": 721,
+     "out_tokens": 21042256,
+     "out_docs": 704,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 14,
+      "spaces": 0,
+      "loop": 0,
+      "dup": 0,
+      "symbols": 3
+     }
+    },
+    "A_corpus_text_ruwikisource-00015.jsonl.u16": {
+     "in_tokens": 20446572,
+     "in_docs": 1648,
+     "out_tokens": 20228917,
+     "out_docs": 1581,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 61,
+      "spaces": 0,
+      "loop": 0,
+      "dup": 0,
+      "symbols": 6
+     }
+    },
+    "A_corpus_text_ruwikisource-00016.jsonl.u16": {
+     "in_tokens": 20256350,
+     "in_docs": 972,
+     "out_tokens": 20021427,
+     "out_docs": 940,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 27,
+      "spaces": 0,
+      "loop": 0,
+      "dup": 0,
+      "symbols": 5
+     }
+    },
+    "A_corpus_text_ruwikisource-00017.jsonl.u16": {
+     "in_tokens": 19206690,
+     "in_docs": 1224,
+     "out_tokens": 19161710,
+     "out_docs": 1194,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 21,
+      "spaces": 0,
+      "loop": 0,
+      "dup": 0,
+      "symbols": 9
+     }
+    },
+    "A_corpus_text_ruwikisource-00018.jsonl.u16": {
+     "in_tokens": 18688201,
+     "in_docs": 867,
+     "out_tokens": 18575277,
+     "out_docs": 841,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 19,
+      "spaces": 0,
+      "loop": 0,
+      "dup": 0,
+      "symbols": 7
+     }
+    },
+    "A_corpus_text_ruwikisource-00019.jsonl.u16": {
+     "in_tokens": 19794454,
+     "in_docs": 702,
+     "out_tokens": 19522548,
+     "out_docs": 685,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 12,
+      "spaces": 0,
+      "loop": 0,
+      "dup": 0,
+      "symbols": 5
+     }
+    },
+    "A_corpus_text_ruwikisource-00020.jsonl.u16": {
+     "in_tokens": 16079893,
+     "in_docs": 989,
+     "out_tokens": 15781007,
+     "out_docs": 974,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 10,
+      "spaces": 0,
+      "loop": 0,
+      "dup": 0,
+      "symbols": 5
+     }
+    },
+    "A_corpus_text_ruwikisource-00021.jsonl.u16": {
+     "in_tokens": 20710611,
+     "in_docs": 792,
+     "out_tokens": 20479078,
+     "out_docs": 774,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 16,
+      "spaces": 0,
+      "loop": 0,
+      "dup": 0,
+      "symbols": 2
+     }
+    },
+    "A_corpus_text_ruwikisource-00022.jsonl.u16": {
+     "in_tokens": 21930999,
+     "in_docs": 1837,
+     "out_tokens": 21549397,
+     "out_docs": 1712,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 121,
+      "spaces": 0,
+      "loop": 0,
+      "dup": 1,
+      "symbols": 3
+     }
+    },
+    "A_corpus_text_ruwikisource-00023.jsonl.u16": {
+     "in_tokens": 16201149,
+     "in_docs": 1726,
+     "out_tokens": 16144664,
+     "out_docs": 1713,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 10,
+      "spaces": 0,
+      "loop": 0,
+      "dup": 2,
+      "symbols": 1
+     }
+    },
+    "A_corpus_text_ruwikisource-00024.jsonl.u16": {
+     "in_tokens": 16860202,
+     "in_docs": 720,
+     "out_tokens": 16734190,
+     "out_docs": 698,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 16,
+      "spaces": 0,
+      "loop": 0,
+      "dup": 0,
+      "symbols": 6
+     }
+    },
+    "A_corpus_text_ruwikisource-00025.jsonl.u16": {
+     "in_tokens": 21058889,
+     "in_docs": 1739,
+     "out_tokens": 20726996,
+     "out_docs": 1547,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 173,
+      "spaces": 0,
+      "loop": 0,
+      "dup": 0,
+      "symbols": 19
+     }
+    },
+    "A_corpus_text_ruwikisource-00026.jsonl.u16": {
+     "in_tokens": 18147261,
+     "in_docs": 1012,
+     "out_tokens": 17488245,
+     "out_docs": 991,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 15,
+      "spaces": 0,
+      "loop": 0,
+      "dup": 1,
+      "symbols": 5
+     }
+    },
+    "A_corpus_text_ruwikisource-00027.jsonl.u16": {
+     "in_tokens": 16095937,
+     "in_docs": 821,
+     "out_tokens": 16040538,
+     "out_docs": 798,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 20,
+      "spaces": 0,
+      "loop": 0,
+      "dup": 0,
+      "symbols": 3
+     }
+    },
+    "A_corpus_text_ruwikisource-00028.jsonl.u16": {
+     "in_tokens": 19973660,
+     "in_docs": 1250,
+     "out_tokens": 19561780,
+     "out_docs": 1196,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 49,
+      "spaces": 0,
+      "loop": 0,
+      "dup": 0,
+      "symbols": 5
+     }
+    },
+    "A_corpus_text_ruwikisource-00029.jsonl.u16": {
+     "in_tokens": 19152963,
+     "in_docs": 1493,
+     "out_tokens": 18973793,
+     "out_docs": 1459,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 26,
+      "spaces": 0,
+      "loop": 0,
+      "dup": 3,
+      "symbols": 5
+     }
+    },
+    "A_corpus_text_ruwikisource-00030.jsonl.u16": {
+     "in_tokens": 23943720,
+     "in_docs": 1202,
+     "out_tokens": 22505147,
+     "out_docs": 1162,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 36,
+      "spaces": 0,
+      "loop": 0,
+      "dup": 1,
+      "symbols": 3
+     }
+    },
+    "A_corpus_text_ruwikisource-00031.jsonl.u16": {
+     "in_tokens": 19528361,
+     "in_docs": 916,
+     "out_tokens": 19297053,
+     "out_docs": 887,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 26,
+      "spaces": 0,
+      "loop": 0,
+      "dup": 1,
+      "symbols": 2
+     }
+    },
+    "A_corpus_text_ruwikisource-00032.jsonl.u16": {
+     "in_tokens": 17943409,
+     "in_docs": 965,
+     "out_tokens": 17481760,
+     "out_docs": 922,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 42,
+      "spaces": 0,
+      "loop": 0,
+      "dup": 0,
+      "symbols": 1
+     }
+    },
+    "A_corpus_text_ruwikisource-00033.jsonl.u16": {
+     "in_tokens": 20088330,
+     "in_docs": 1051,
+     "out_tokens": 19848521,
+     "out_docs": 1035,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 12,
+      "spaces": 0,
+      "loop": 0,
+      "dup": 0,
+      "symbols": 4
+     }
+    },
+    "A_corpus_text_ruwikisource-00034.jsonl.u16": {
+     "in_tokens": 20851665,
+     "in_docs": 837,
+     "out_tokens": 20768477,
+     "out_docs": 805,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 24,
+      "spaces": 0,
+      "loop": 0,
+      "dup": 0,
+      "symbols": 8
+     }
+    },
+    "A_corpus_text_ruwikisource-00035.jsonl.u16": {
+     "in_tokens": 21125038,
+     "in_docs": 1200,
+     "out_tokens": 19042286,
+     "out_docs": 1169,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 23,
+      "spaces": 0,
+      "loop": 0,
+      "dup": 0,
+      "symbols": 8
+     }
+    },
+    "A_corpus_text_ruwikisource-00036.jsonl.u16": {
+     "in_tokens": 14674647,
+     "in_docs": 845,
+     "out_tokens": 14562433,
+     "out_docs": 814,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 24,
+      "spaces": 0,
+      "loop": 0,
+      "dup": 1,
+      "symbols": 6
+     }
+    },
+    "A_corpus_text_ruwikisource-00037.jsonl.u16": {
+     "in_tokens": 20044689,
+     "in_docs": 943,
+     "out_tokens": 19988733,
+     "out_docs": 927,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 9,
+      "spaces": 0,
+      "loop": 0,
+      "dup": 0,
+      "symbols": 7
+     }
+    },
+    "A_corpus_text_ruwikisource-00038.jsonl.u16": {
+     "in_tokens": 20687134,
+     "in_docs": 772,
+     "out_tokens": 20599622,
+     "out_docs": 752,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 14,
+      "spaces": 0,
+      "loop": 0,
+      "dup": 0,
+      "symbols": 6
+     }
+    },
+    "A_corpus_text_ruwikisource-00039.jsonl.u16": {
+     "in_tokens": 18339658,
+     "in_docs": 1685,
+     "out_tokens": 17929510,
+     "out_docs": 1596,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 74,
+      "spaces": 0,
+      "loop": 0,
+      "dup": 1,
+      "symbols": 14
+     }
+    },
+    "A_corpus_text_ruwikisource-00040.jsonl.u16": {
+     "in_tokens": 17112865,
+     "in_docs": 1421,
+     "out_tokens": 16906409,
+     "out_docs": 1387,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 23,
+      "spaces": 0,
+      "loop": 0,
+      "dup": 0,
+      "symbols": 11
+     }
+    },
+    "A_corpus_text_ruwikisource-00041.jsonl.u16": {
+     "in_tokens": 13142556,
+     "in_docs": 1143,
+     "out_tokens": 12266400,
+     "out_docs": 1090,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 44,
+      "spaces": 0,
+      "loop": 0,
+      "dup": 0,
+      "symbols": 9
+     }
+    },
+    "A_corpus_text_ruwikisource-00042.jsonl.u16": {
+     "in_tokens": 13743266,
+     "in_docs": 1182,
+     "out_tokens": 13666663,
+     "out_docs": 1130,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 45,
+      "spaces": 0,
+      "loop": 0,
+      "dup": 0,
+      "symbols": 7
+     }
+    },
+    "A_corpus_text_ruwikisource-00043.jsonl.u16": {
+     "in_tokens": 11291327,
+     "in_docs": 2592,
+     "out_tokens": 10941249,
+     "out_docs": 2374,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 180,
+      "spaces": 0,
+      "loop": 0,
+      "dup": 2,
+      "symbols": 36
+     }
+    }
+   },
+   "in_tokens": 747161615,
+   "out_tokens": 729155892,
+   "in_docs": 92117,
+   "out_docs": 80139
+  },
+  "taiga_proza": {
+   "files": {
+    "train-00000-of-00083-5a836a36820bbc21.parquet.u16": {
+     "in_tokens": 71599143,
+     "in_docs": 19333,
+     "out_tokens": 69043061,
+     "out_docs": 18511,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 2,
+      "digits": 388,
+      "spaces": 0,
+      "loop": 65,
+      "dup": 0,
+      "symbols": 367
+     }
+    },
+    "train-00001-of-00083-6a059492052de562.parquet.u16": {
+     "in_tokens": 65878269,
+     "in_docs": 19378,
+     "out_tokens": 63527188,
+     "out_docs": 18586,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 3,
+      "digits": 380,
+      "spaces": 0,
+      "loop": 60,
+      "dup": 0,
+      "symbols": 349
+     }
+    },
+    "train-00002-of-00083-6ab99ef2eda1556f.parquet.u16": {
+     "in_tokens": 72458952,
+     "in_docs": 19383,
+     "out_tokens": 69055307,
+     "out_docs": 18575,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 1,
+      "digits": 381,
+      "spaces": 0,
+      "loop": 61,
+      "dup": 0,
+      "symbols": 365
+     }
+    },
+    "train-00003-of-00083-fc34df8e6a0b97a4.parquet.u16": {
+     "in_tokens": 68931434,
+     "in_docs": 19385,
+     "out_tokens": 64987223,
+     "out_docs": 18576,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 379,
+      "spaces": 0,
+      "loop": 63,
+      "dup": 0,
+      "symbols": 367
+     }
+    },
+    "train-00004-of-00083-a2a0fa5d28e7d578.parquet.u16": {
+     "in_tokens": 70836688,
+     "in_docs": 19404,
+     "out_tokens": 67829309,
+     "out_docs": 18616,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 1,
+      "digits": 370,
+      "spaces": 0,
+      "loop": 65,
+      "dup": 0,
+      "symbols": 352
+     }
+    },
+    "train-00005-of-00083-806fed410a43fb46.parquet.u16": {
+     "in_tokens": 66736804,
+     "in_docs": 19362,
+     "out_tokens": 63728030,
+     "out_docs": 18558,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 354,
+      "spaces": 0,
+      "loop": 61,
+      "dup": 0,
+      "symbols": 389
+     }
+    },
+    "train-00006-of-00083-d6b9c39127b6005d.parquet.u16": {
+     "in_tokens": 68822695,
+     "in_docs": 19384,
+     "out_tokens": 66122770,
+     "out_docs": 18563,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 1,
+      "digits": 374,
+      "spaces": 0,
+      "loop": 77,
+      "dup": 0,
+      "symbols": 369
+     }
+    },
+    "train-00007-of-00083-206cf23f973bc8bf.parquet.u16": {
+     "in_tokens": 74632198,
+     "in_docs": 19335,
+     "out_tokens": 72106764,
+     "out_docs": 18528,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 1,
+      "digits": 387,
+      "spaces": 0,
+      "loop": 63,
+      "dup": 0,
+      "symbols": 356
+     }
+    },
+    "train-00008-of-00083-7798c30b513dd0ef.parquet.u16": {
+     "in_tokens": 72991980,
+     "in_docs": 19327,
+     "out_tokens": 70109339,
+     "out_docs": 18495,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 388,
+      "spaces": 0,
+      "loop": 67,
+      "dup": 0,
+      "symbols": 377
+     }
+    },
+    "train-00009-of-00083-c787d06e48840b95.parquet.u16": {
+     "in_tokens": 70104505,
+     "in_docs": 19289,
+     "out_tokens": 67113799,
+     "out_docs": 18451,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 1,
+      "digits": 399,
+      "spaces": 0,
+      "loop": 81,
+      "dup": 0,
+      "symbols": 357
+     }
+    },
+    "train-00010-of-00083-66b33c44bfe0c7b5.parquet.u16": {
+     "in_tokens": 71251550,
+     "in_docs": 19344,
+     "out_tokens": 68118744,
+     "out_docs": 18522,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 372,
+      "spaces": 0,
+      "loop": 68,
+      "dup": 0,
+      "symbols": 382
+     }
+    },
+    "train-00011-of-00083-78892dcef5e8b81a.parquet.u16": {
+     "in_tokens": 71096750,
+     "in_docs": 19296,
+     "out_tokens": 67423920,
+     "out_docs": 18486,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 370,
+      "spaces": 0,
+      "loop": 67,
+      "dup": 0,
+      "symbols": 373
+     }
+    },
+    "train-00012-of-00083-87b563f3f9bce3cf.parquet.u16": {
+     "in_tokens": 72855191,
+     "in_docs": 19338,
+     "out_tokens": 69271678,
+     "out_docs": 18574,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 381,
+      "spaces": 0,
+      "loop": 54,
+      "dup": 0,
+      "symbols": 329
+     }
+    },
+    "train-00013-of-00083-edb97b7bf76ff09c.parquet.u16": {
+     "in_tokens": 67985639,
+     "in_docs": 19310,
+     "out_tokens": 64186625,
+     "out_docs": 18490,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 1,
+      "digits": 401,
+      "spaces": 0,
+      "loop": 73,
+      "dup": 0,
+      "symbols": 345
+     }
+    },
+    "train-00014-of-00083-f3fb0cc147fd13de.parquet.u16": {
+     "in_tokens": 73578634,
+     "in_docs": 19339,
+     "out_tokens": 71226190,
+     "out_docs": 18518,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 1,
+      "digits": 398,
+      "spaces": 0,
+      "loop": 78,
+      "dup": 0,
+      "symbols": 344
+     }
+    },
+    "train-00015-of-00083-70d08a76ff00569d.parquet.u16": {
+     "in_tokens": 68782339,
+     "in_docs": 19248,
+     "out_tokens": 65568467,
+     "out_docs": 18438,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 412,
+      "spaces": 0,
+      "loop": 59,
+      "dup": 0,
+      "symbols": 339
+     }
+    },
+    "train-00016-of-00083-6bc8346b4013c142.parquet.u16": {
+     "in_tokens": 72542025,
+     "in_docs": 19307,
+     "out_tokens": 69638483,
+     "out_docs": 18465,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 367,
+      "spaces": 0,
+      "loop": 66,
+      "dup": 0,
+      "symbols": 409
+     }
+    },
+    "train-00017-of-00083-04a3c7079131f12b.parquet.u16": {
+     "in_tokens": 70419061,
+     "in_docs": 19295,
+     "out_tokens": 67093312,
+     "out_docs": 18523,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 348,
+      "spaces": 0,
+      "loop": 66,
+      "dup": 0,
+      "symbols": 358
+     }
+    },
+    "train-00018-of-00083-f30994cb848d3e09.parquet.u16": {
+     "in_tokens": 67973780,
+     "in_docs": 19215,
+     "out_tokens": 64346961,
+     "out_docs": 18399,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 1,
+      "digits": 387,
+      "spaces": 0,
+      "loop": 72,
+      "dup": 0,
+      "symbols": 356
+     }
+    },
+    "train-00019-of-00083-e06aab21bb010ff4.parquet.u16": {
+     "in_tokens": 74020515,
+     "in_docs": 19330,
+     "out_tokens": 70479105,
+     "out_docs": 18503,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 433,
+      "spaces": 0,
+      "loop": 53,
+      "dup": 0,
+      "symbols": 341
+     }
+    },
+    "train-00020-of-00083-3fe790dab31d2934.parquet.u16": {
+     "in_tokens": 70593719,
+     "in_docs": 19212,
+     "out_tokens": 67744155,
+     "out_docs": 18376,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 1,
+      "digits": 376,
+      "spaces": 0,
+      "loop": 68,
+      "dup": 0,
+      "symbols": 391
+     }
+    },
+    "train-00021-of-00083-003ae89b5495f890.parquet.u16": {
+     "in_tokens": 77221733,
+     "in_docs": 19262,
+     "out_tokens": 74941813,
+     "out_docs": 18480,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 378,
+      "spaces": 0,
+      "loop": 72,
+      "dup": 1,
+      "symbols": 331
+     }
+    },
+    "train-00022-of-00083-068ead7b486e428a.parquet.u16": {
+     "in_tokens": 70402994,
+     "in_docs": 19296,
+     "out_tokens": 66985902,
+     "out_docs": 18527,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 1,
+      "digits": 370,
+      "spaces": 0,
+      "loop": 59,
+      "dup": 0,
+      "symbols": 339
+     }
+    },
+    "train-00023-of-00083-1f40a64dba87d84e.parquet.u16": {
+     "in_tokens": 73215994,
+     "in_docs": 19293,
+     "out_tokens": 69453576,
+     "out_docs": 18518,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 2,
+      "digits": 363,
+      "spaces": 0,
+      "loop": 54,
+      "dup": 0,
+      "symbols": 356
+     }
+    },
+    "train-00024-of-00083-217d532e7a79e5d6.parquet.u16": {
+     "in_tokens": 70596027,
+     "in_docs": 19316,
+     "out_tokens": 66923163,
+     "out_docs": 18551,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 1,
+      "digits": 360,
+      "spaces": 0,
+      "loop": 60,
+      "dup": 0,
+      "symbols": 344
+     }
+    },
+    "train-00025-of-00083-4b92fd1e19b30e3e.parquet.u16": {
+     "in_tokens": 66907828,
+     "in_docs": 19202,
+     "out_tokens": 64618281,
+     "out_docs": 18401,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 363,
+      "spaces": 0,
+      "loop": 74,
+      "dup": 0,
+      "symbols": 364
+     }
+    },
+    "train-00026-of-00083-1c7b83df6139b416.parquet.u16": {
+     "in_tokens": 71718088,
+     "in_docs": 19335,
+     "out_tokens": 68606653,
+     "out_docs": 18558,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 354,
+      "spaces": 0,
+      "loop": 72,
+      "dup": 0,
+      "symbols": 351
+     }
+    },
+    "train-00027-of-00083-477937246934246e.parquet.u16": {
+     "in_tokens": 76209317,
+     "in_docs": 19253,
+     "out_tokens": 71776120,
+     "out_docs": 18424,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 399,
+      "spaces": 0,
+      "loop": 76,
+      "dup": 0,
+      "symbols": 354
+     }
+    },
+    "train-00028-of-00083-56387ae5799755e7.parquet.u16": {
+     "in_tokens": 72312031,
+     "in_docs": 19284,
+     "out_tokens": 69111150,
+     "out_docs": 18469,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 370,
+      "spaces": 0,
+      "loop": 76,
+      "dup": 0,
+      "symbols": 369
+     }
+    },
+    "train-00029-of-00083-9ce47d2470d00c7b.parquet.u16": {
+     "in_tokens": 71919549,
+     "in_docs": 19272,
+     "out_tokens": 69080028,
+     "out_docs": 18483,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 1,
+      "digits": 346,
+      "spaces": 0,
+      "loop": 67,
+      "dup": 0,
+      "symbols": 375
+     }
+    },
+    "train-00030-of-00083-947ef89eb223e03d.parquet.u16": {
+     "in_tokens": 71656393,
+     "in_docs": 19199,
+     "out_tokens": 68473271,
+     "out_docs": 18471,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 1,
+      "digits": 332,
+      "spaces": 0,
+      "loop": 61,
+      "dup": 1,
+      "symbols": 333
+     }
+    },
+    "train-00031-of-00083-b6de6080b0e7da40.parquet.u16": {
+     "in_tokens": 69110265,
+     "in_docs": 19221,
+     "out_tokens": 66388640,
+     "out_docs": 18426,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 357,
+      "spaces": 0,
+      "loop": 76,
+      "dup": 0,
+      "symbols": 362
+     }
+    },
+    "train-00032-of-00083-f2363b31b380aeeb.parquet.u16": {
+     "in_tokens": 68632721,
+     "in_docs": 19263,
+     "out_tokens": 65308707,
+     "out_docs": 18440,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 394,
+      "spaces": 0,
+      "loop": 61,
+      "dup": 0,
+      "symbols": 368
+     }
+    },
+    "train-00033-of-00083-e4dfbaf04f446707.parquet.u16": {
+     "in_tokens": 67914122,
+     "in_docs": 19224,
+     "out_tokens": 65337677,
+     "out_docs": 18427,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 402,
+      "spaces": 0,
+      "loop": 67,
+      "dup": 0,
+      "symbols": 328
+     }
+    },
+    "train-00034-of-00083-81a7b5036f08a08c.parquet.u16": {
+     "in_tokens": 67023792,
+     "in_docs": 19160,
+     "out_tokens": 64151552,
+     "out_docs": 18344,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 382,
+      "spaces": 0,
+      "loop": 71,
+      "dup": 0,
+      "symbols": 363
+     }
+    },
+    "train-00035-of-00083-9dd49a672227e132.parquet.u16": {
+     "in_tokens": 69022015,
+     "in_docs": 19222,
+     "out_tokens": 65597253,
+     "out_docs": 18391,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 2,
+      "digits": 407,
+      "spaces": 0,
+      "loop": 64,
+      "dup": 0,
+      "symbols": 358
+     }
+    },
+    "train-00036-of-00083-5ca8130c7932a8a4.parquet.u16": {
+     "in_tokens": 71893318,
+     "in_docs": 19192,
+     "out_tokens": 68489334,
+     "out_docs": 18456,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 4,
+      "digits": 350,
+      "spaces": 0,
+      "loop": 52,
+      "dup": 0,
+      "symbols": 330
+     }
+    },
+    "train-00037-of-00083-a007151171e28e5f.parquet.u16": {
+     "in_tokens": 71399986,
+     "in_docs": 19271,
+     "out_tokens": 67512906,
+     "out_docs": 18446,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 1,
+      "digits": 402,
+      "spaces": 0,
+      "loop": 64,
+      "dup": 0,
+      "symbols": 358
+     }
+    },
+    "train-00038-of-00083-0aaf5a258e025c33.parquet.u16": {
+     "in_tokens": 68926522,
+     "in_docs": 19231,
+     "out_tokens": 66365963,
+     "out_docs": 18402,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 378,
+      "spaces": 0,
+      "loop": 90,
+      "dup": 0,
+      "symbols": 361
+     }
+    },
+    "train-00039-of-00083-cca56de2b8e9d391.parquet.u16": {
+     "in_tokens": 68943290,
+     "in_docs": 19298,
+     "out_tokens": 65320377,
+     "out_docs": 18530,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 1,
+      "digits": 365,
+      "spaces": 0,
+      "loop": 58,
+      "dup": 0,
+      "symbols": 344
+     }
+    },
+    "train-00040-of-00083-7d7d325db5ce5a26.parquet.u16": {
+     "in_tokens": 73727207,
+     "in_docs": 19156,
+     "out_tokens": 70391672,
+     "out_docs": 18384,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 371,
+      "spaces": 0,
+      "loop": 50,
+      "dup": 0,
+      "symbols": 351
+     }
+    },
+    "train-00041-of-00083-d01d29fb641a543f.parquet.u16": {
+     "in_tokens": 70096879,
+     "in_docs": 19322,
+     "out_tokens": 67416138,
+     "out_docs": 18532,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 1,
+      "digits": 365,
+      "spaces": 0,
+      "loop": 69,
+      "dup": 0,
+      "symbols": 355
+     }
+    },
+    "train-00042-of-00083-f333da4cd2f0b54e.parquet.u16": {
+     "in_tokens": 67097983,
+     "in_docs": 19274,
+     "out_tokens": 63838806,
+     "out_docs": 18461,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 1,
+      "digits": 380,
+      "spaces": 0,
+      "loop": 70,
+      "dup": 0,
+      "symbols": 362
+     }
+    },
+    "train-00043-of-00083-8ef4d489d5a54fa0.parquet.u16": {
+     "in_tokens": 70887596,
+     "in_docs": 19181,
+     "out_tokens": 67823959,
+     "out_docs": 18390,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 1,
+      "digits": 371,
+      "spaces": 0,
+      "loop": 70,
+      "dup": 0,
+      "symbols": 349
+     }
+    },
+    "train-00044-of-00083-96a5628198a1d678.parquet.u16": {
+     "in_tokens": 72037487,
+     "in_docs": 19276,
+     "out_tokens": 69055527,
+     "out_docs": 18475,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 2,
+      "digits": 357,
+      "spaces": 0,
+      "loop": 74,
+      "dup": 0,
+      "symbols": 368
+     }
+    },
+    "train-00045-of-00083-056e60c2e2091010.parquet.u16": {
+     "in_tokens": 70094076,
+     "in_docs": 19233,
+     "out_tokens": 66486523,
+     "out_docs": 18440,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 369,
+      "spaces": 0,
+      "loop": 85,
+      "dup": 0,
+      "symbols": 339
+     }
+    },
+    "train-00046-of-00083-a3be551f43b4980f.parquet.u16": {
+     "in_tokens": 70125113,
+     "in_docs": 19239,
+     "out_tokens": 67114313,
+     "out_docs": 18448,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 1,
+      "digits": 366,
+      "spaces": 0,
+      "loop": 65,
+      "dup": 0,
+      "symbols": 359
+     }
+    },
+    "train-00047-of-00083-379d75b0a5753754.parquet.u16": {
+     "in_tokens": 68721223,
+     "in_docs": 19168,
+     "out_tokens": 66123517,
+     "out_docs": 18387,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 380,
+      "spaces": 0,
+      "loop": 60,
+      "dup": 0,
+      "symbols": 341
+     }
+    },
+    "train-00048-of-00083-108c744b2e03cded.parquet.u16": {
+     "in_tokens": 69189817,
+     "in_docs": 19201,
+     "out_tokens": 65880906,
+     "out_docs": 18394,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 1,
+      "digits": 385,
+      "spaces": 0,
+      "loop": 62,
+      "dup": 0,
+      "symbols": 359
+     }
+    },
+    "train-00049-of-00083-9190ac323d7daa7c.parquet.u16": {
+     "in_tokens": 68081559,
+     "in_docs": 19134,
+     "out_tokens": 65173529,
+     "out_docs": 18340,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 4,
+      "digits": 371,
+      "spaces": 0,
+      "loop": 67,
+      "dup": 0,
+      "symbols": 352
+     }
+    },
+    "train-00050-of-00083-0f4e0034a6ec2340.parquet.u16": {
+     "in_tokens": 70693197,
+     "in_docs": 19155,
+     "out_tokens": 67935327,
+     "out_docs": 18412,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 1,
+      "digits": 334,
+      "spaces": 0,
+      "loop": 67,
+      "dup": 0,
+      "symbols": 341
+     }
+    },
+    "train-00051-of-00083-04701810086296db.parquet.u16": {
+     "in_tokens": 74126387,
+     "in_docs": 19168,
+     "out_tokens": 70594806,
+     "out_docs": 18397,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 385,
+      "spaces": 0,
+      "loop": 62,
+      "dup": 0,
+      "symbols": 324
+     }
+    },
+    "train-00052-of-00083-6bb12fbe72c34435.parquet.u16": {
+     "in_tokens": 67523346,
+     "in_docs": 19151,
+     "out_tokens": 63613368,
+     "out_docs": 18323,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 1,
+      "digits": 408,
+      "spaces": 0,
+      "loop": 63,
+      "dup": 0,
+      "symbols": 356
+     }
+    },
+    "train-00053-of-00083-74f954438d9b44c4.parquet.u16": {
+     "in_tokens": 66447897,
+     "in_docs": 19182,
+     "out_tokens": 63028333,
+     "out_docs": 18383,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 355,
+      "spaces": 0,
+      "loop": 69,
+      "dup": 0,
+      "symbols": 375
+     }
+    },
+    "train-00054-of-00083-2e989029460426fa.parquet.u16": {
+     "in_tokens": 68461756,
+     "in_docs": 19162,
+     "out_tokens": 65662974,
+     "out_docs": 18292,
+     "dropped": {
+      "short": 1,
+      "bad": 0,
+      "letters": 1,
+      "digits": 424,
+      "spaces": 0,
+      "loop": 64,
+      "dup": 0,
+      "symbols": 380
+     }
+    },
+    "train-00055-of-00083-97fa808ce7574b11.parquet.u16": {
+     "in_tokens": 66858296,
+     "in_docs": 19160,
+     "out_tokens": 63135834,
+     "out_docs": 18346,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 1,
+      "digits": 374,
+      "spaces": 0,
+      "loop": 61,
+      "dup": 0,
+      "symbols": 378
+     }
+    },
+    "train-00056-of-00083-acb22709d17a5f57.parquet.u16": {
+     "in_tokens": 68188559,
+     "in_docs": 19131,
+     "out_tokens": 65164995,
+     "out_docs": 18300,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 356,
+      "spaces": 0,
+      "loop": 71,
+      "dup": 0,
+      "symbols": 404
+     }
+    },
+    "train-00057-of-00083-e4e937ae19258ce6.parquet.u16": {
+     "in_tokens": 69673603,
+     "in_docs": 19140,
+     "out_tokens": 66821014,
+     "out_docs": 18329,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 2,
+      "digits": 369,
+      "spaces": 0,
+      "loop": 63,
+      "dup": 0,
+      "symbols": 377
+     }
+    },
+    "train-00058-of-00083-cf60b853b5ea6ba4.parquet.u16": {
+     "in_tokens": 71369397,
+     "in_docs": 19327,
+     "out_tokens": 66422397,
+     "out_docs": 18337,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 2,
+      "digits": 381,
+      "spaces": 0,
+      "loop": 69,
+      "dup": 173,
+      "symbols": 365
+     }
+    },
+    "train-00060-of-00083-0553abf10784d6ab.parquet.u16": {
+     "in_tokens": 72521072,
+     "in_docs": 19432,
+     "out_tokens": 68635531,
+     "out_docs": 18454,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 397,
+      "spaces": 0,
+      "loop": 66,
+      "dup": 181,
+      "symbols": 334
+     }
+    },
+    "train-00062-of-00083-44e7eb506d92ae15.parquet.u16": {
+     "in_tokens": 66712043,
+     "in_docs": 19338,
+     "out_tokens": 63111300,
+     "out_docs": 18346,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 1,
+      "digits": 373,
+      "spaces": 0,
+      "loop": 71,
+      "dup": 181,
+      "symbols": 366
+     }
+    },
+    "train-00064-of-00083-96e72d917b97f76a.parquet.u16": {
+     "in_tokens": 72142987,
+     "in_docs": 19428,
+     "out_tokens": 68762832,
+     "out_docs": 18475,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 359,
+      "spaces": 0,
+      "loop": 62,
+      "dup": 165,
+      "symbols": 367
+     }
+    },
+    "train-00066-of-00083-331fcb8bab602d04.parquet.u16": {
+     "in_tokens": 71243445,
+     "in_docs": 19371,
+     "out_tokens": 67383084,
+     "out_docs": 18370,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 389,
+      "spaces": 0,
+      "loop": 58,
+      "dup": 186,
+      "symbols": 368
+     }
+    },
+    "train-00068-of-00083-d0e08880c290f863.parquet.u16": {
+     "in_tokens": 69606719,
+     "in_docs": 19409,
+     "out_tokens": 65951262,
+     "out_docs": 18417,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 3,
+      "digits": 384,
+      "spaces": 0,
+      "loop": 70,
+      "dup": 165,
+      "symbols": 370
+     }
+    },
+    "train-00070-of-00083-b1bfb1a98abee7f4.parquet.u16": {
+     "in_tokens": 67053871,
+     "in_docs": 19285,
+     "out_tokens": 63866712,
+     "out_docs": 18336,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 353,
+      "spaces": 0,
+      "loop": 89,
+      "dup": 159,
+      "symbols": 348
+     }
+    },
+    "train-00072-of-00083-3f8a9d429fbb0295.parquet.u16": {
+     "in_tokens": 72260863,
+     "in_docs": 19317,
+     "out_tokens": 67890694,
+     "out_docs": 18320,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 1,
+      "digits": 400,
+      "spaces": 0,
+      "loop": 75,
+      "dup": 174,
+      "symbols": 347
+     }
+    },
+    "train-00074-of-00083-22a995c5ec32c53d.parquet.u16": {
+     "in_tokens": 67622820,
+     "in_docs": 19378,
+     "out_tokens": 64213270,
+     "out_docs": 18397,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 1,
+      "digits": 391,
+      "spaces": 0,
+      "loop": 77,
+      "dup": 155,
+      "symbols": 357
+     }
+    },
+    "train-00076-of-00083-bf50a11e77f334c4.parquet.u16": {
+     "in_tokens": 67921487,
+     "in_docs": 19309,
+     "out_tokens": 64426589,
+     "out_docs": 18368,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 348,
+      "spaces": 0,
+      "loop": 79,
+      "dup": 143,
+      "symbols": 371
+     }
+    },
+    "train-00078-of-00083-19b586051f305492.parquet.u16": {
+     "in_tokens": 70124742,
+     "in_docs": 19312,
+     "out_tokens": 66020037,
+     "out_docs": 18355,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 5,
+      "digits": 365,
+      "spaces": 0,
+      "loop": 82,
+      "dup": 161,
+      "symbols": 344
+     }
+    },
+    "train-00080-of-00083-17404c29800a9b86.parquet.u16": {
+     "in_tokens": 69512178,
+     "in_docs": 19374,
+     "out_tokens": 66047786,
+     "out_docs": 18447,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 1,
+      "digits": 394,
+      "spaces": 0,
+      "loop": 56,
+      "dup": 144,
+      "symbols": 332
+     }
+    },
+    "train-00082-of-00083-f45d76e5050c0ca2.parquet.u16": {
+     "in_tokens": 68810017,
+     "in_docs": 19284,
+     "out_tokens": 65622098,
+     "out_docs": 18320,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 401,
+      "spaces": 0,
+      "loop": 75,
+      "dup": 153,
+      "symbols": 335
+     }
+    }
+   },
+   "in_tokens": 4988051478,
+   "out_tokens": 4756777929,
+   "in_docs": 1368605,
+   "out_docs": 1309472
+  },
+  "taiga_poeziya": {
+   "files": {
+    "train-00001-of-00029-03f3e7381aa15b2b.parquet.u16": {
+     "in_tokens": 83079490,
+     "in_docs": 312563,
+     "out_tokens": 74194993,
+     "out_docs": 280815,
+     "dropped": {
+      "short": 6769,
+      "bad": 0,
+      "letters": 21,
+      "digits": 8365,
+      "spaces": 3,
+      "loop": 2819,
+      "dup": 1159,
+      "symbols": 12612
+     }
+    },
+    "train-00003-of-00029-3ac30351457e4682.parquet.u16": {
+     "in_tokens": 81498421,
+     "in_docs": 310999,
+     "out_tokens": 73263410,
+     "out_docs": 279584,
+     "dropped": {
+      "short": 6568,
+      "bad": 0,
+      "letters": 18,
+      "digits": 8059,
+      "spaces": 4,
+      "loop": 2926,
+      "dup": 1057,
+      "symbols": 12783
+     }
+    },
+    "train-00005-of-00029-aa0633bc8c40be5b.parquet.u16": {
+     "in_tokens": 81053883,
+     "in_docs": 309563,
+     "out_tokens": 73249545,
+     "out_docs": 278212,
+     "dropped": {
+      "short": 6501,
+      "bad": 0,
+      "letters": 27,
+      "digits": 8048,
+      "spaces": 4,
+      "loop": 2959,
+      "dup": 1138,
+      "symbols": 12674
+     }
+    },
+    "train-00007-of-00029-8496bced04d599f3.parquet.u16": {
+     "in_tokens": 81722433,
+     "in_docs": 308048,
+     "out_tokens": 73272962,
+     "out_docs": 276788,
+     "dropped": {
+      "short": 6373,
+      "bad": 0,
+      "letters": 15,
+      "digits": 8003,
+      "spaces": 1,
+      "loop": 2872,
+      "dup": 1124,
+      "symbols": 12872
+     }
+    },
+    "train-00009-of-00029-dc8a444ed00ff2fc.parquet.u16": {
+     "in_tokens": 77011700,
+     "in_docs": 306235,
+     "out_tokens": 70111084,
+     "out_docs": 275371,
+     "dropped": {
+      "short": 6359,
+      "bad": 0,
+      "letters": 22,
+      "digits": 7961,
+      "spaces": 1,
+      "loop": 2756,
+      "dup": 1019,
+      "symbols": 12746
+     }
+    },
+    "train-00011-of-00029-1a61b9db67dcbd12.parquet.u16": {
+     "in_tokens": 78566415,
+     "in_docs": 304813,
+     "out_tokens": 70646449,
+     "out_docs": 274211,
+     "dropped": {
+      "short": 6374,
+      "bad": 0,
+      "letters": 17,
+      "digits": 7964,
+      "spaces": 5,
+      "loop": 2695,
+      "dup": 1079,
+      "symbols": 12468
+     }
+    },
+    "train-00013-of-00029-a126940cf9526590.parquet.u16": {
+     "in_tokens": 79368457,
+     "in_docs": 303270,
+     "out_tokens": 71539960,
+     "out_docs": 272797,
+     "dropped": {
+      "short": 6219,
+      "bad": 0,
+      "letters": 27,
+      "digits": 7885,
+      "spaces": 5,
+      "loop": 2822,
+      "dup": 994,
+      "symbols": 12521
+     }
+    },
+    "train-00015-of-00029-3d4abb453b85b256.parquet.u16": {
+     "in_tokens": 77377749,
+     "in_docs": 301983,
+     "out_tokens": 70078978,
+     "out_docs": 271571,
+     "dropped": {
+      "short": 6293,
+      "bad": 0,
+      "letters": 19,
+      "digits": 7730,
+      "spaces": 6,
+      "loop": 2806,
+      "dup": 1032,
+      "symbols": 12526
+     }
+    },
+    "train-00017-of-00029-0bbb17c9796184b8.parquet.u16": {
+     "in_tokens": 75804058,
+     "in_docs": 300305,
+     "out_tokens": 67758891,
+     "out_docs": 270148,
+     "dropped": {
+      "short": 6315,
+      "bad": 0,
+      "letters": 14,
+      "digits": 7891,
+      "spaces": 1,
+      "loop": 2637,
+      "dup": 951,
+      "symbols": 12348
+     }
+    },
+    "train-00019-of-00029-e67f0471eed804f4.parquet.u16": {
+     "in_tokens": 76912838,
+     "in_docs": 298799,
+     "out_tokens": 69347601,
+     "out_docs": 268757,
+     "dropped": {
+      "short": 6036,
+      "bad": 0,
+      "letters": 25,
+      "digits": 7922,
+      "spaces": 1,
+      "loop": 2748,
+      "dup": 939,
+      "symbols": 12371
+     }
+    },
+    "train-00021-of-00029-495a99dc73568ec4.parquet.u16": {
+     "in_tokens": 75127009,
+     "in_docs": 297364,
+     "out_tokens": 67723889,
+     "out_docs": 267518,
+     "dropped": {
+      "short": 6070,
+      "bad": 0,
+      "letters": 20,
+      "digits": 7739,
+      "spaces": 0,
+      "loop": 2699,
+      "dup": 931,
+      "symbols": 12387
+     }
+    },
+    "train-00023-of-00029-58c7735936775f1a.parquet.u16": {
+     "in_tokens": 76303403,
+     "in_docs": 295739,
+     "out_tokens": 68262689,
+     "out_docs": 266113,
+     "dropped": {
+      "short": 6036,
+      "bad": 0,
+      "letters": 30,
+      "digits": 7751,
+      "spaces": 2,
+      "loop": 2654,
+      "dup": 923,
+      "symbols": 12230
+     }
+    },
+    "train-00025-of-00029-19e08977ba06c5bc.parquet.u16": {
+     "in_tokens": 73954601,
+     "in_docs": 294371,
+     "out_tokens": 66841070,
+     "out_docs": 264909,
+     "dropped": {
+      "short": 5924,
+      "bad": 0,
+      "letters": 11,
+      "digits": 7627,
+      "spaces": 5,
+      "loop": 2669,
+      "dup": 918,
+      "symbols": 12308
+     }
+    },
+    "train-00027-of-00029-21df764ba91d367c.parquet.u16": {
+     "in_tokens": 74393929,
+     "in_docs": 292920,
+     "out_tokens": 67513027,
+     "out_docs": 263883,
+     "dropped": {
+      "short": 5817,
+      "bad": 0,
+      "letters": 23,
+      "digits": 7495,
+      "spaces": 2,
+      "loop": 2765,
+      "dup": 893,
+      "symbols": 12042
+     }
+    }
+   },
+   "in_tokens": 1092174386,
+   "out_tokens": 983804548,
+   "in_docs": 4236972,
+   "out_docs": 3810677
+  },
+  "taiga_zhurnaly": {
+   "files": {
+    "Arzamas-00000-of-00001-0a8a7fbd26e33b6f.parquet.u16": {
+     "in_tokens": 600159,
+     "in_docs": 274,
+     "out_tokens": 596734,
+     "out_docs": 264,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 9,
+      "spaces": 0,
+      "loop": 0,
+      "dup": 0,
+      "symbols": 1
+     }
+    },
+    "Fontanka-00001-of-00002-72649328cce10b69.parquet.u16": {
+     "in_tokens": 45853914,
+     "in_docs": 165640,
+     "out_tokens": 42749704,
+     "out_docs": 150607,
+     "dropped": {
+      "short": 1,
+      "bad": 8,
+      "letters": 0,
+      "digits": 14743,
+      "spaces": 0,
+      "loop": 231,
+      "dup": 0,
+      "symbols": 50
+     }
+    },
+    "KP-00000-of-00001-e0ed89ba096bf5f8.parquet.u16": {
+     "in_tokens": 7579479,
+     "in_docs": 44819,
+     "out_tokens": 6468013,
+     "out_docs": 38517,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 6288,
+      "spaces": 0,
+      "loop": 0,
+      "dup": 2,
+      "symbols": 12
+     }
+    },
+    "Magazines-00000-of-00005-e968dad62b997e94.parquet.u16": {
+     "in_tokens": 70893691,
+     "in_docs": 7583,
+     "out_tokens": 67572390,
+     "out_docs": 7305,
+     "dropped": {
+      "short": 0,
+      "bad": 58,
+      "letters": 0,
+      "digits": 95,
+      "spaces": 0,
+      "loop": 107,
+      "dup": 0,
+      "symbols": 18
+     }
+    },
+    "Magazines-00002-of-00005-74db1012635ef5ca.parquet.u16": {
+     "in_tokens": 61551818,
+     "in_docs": 7651,
+     "out_tokens": 59507107,
+     "out_docs": 7480,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 111,
+      "spaces": 0,
+      "loop": 50,
+      "dup": 0,
+      "symbols": 10
+     }
+    },
+    "Magazines-00004-of-00005-2ee3c155f4bbedfa.parquet.u16": {
+     "in_tokens": 63641772,
+     "in_docs": 7694,
+     "out_tokens": 62924314,
+     "out_docs": 7580,
+     "dropped": {
+      "short": 0,
+      "bad": 5,
+      "letters": 0,
+      "digits": 23,
+      "spaces": 0,
+      "loop": 70,
+      "dup": 1,
+      "symbols": 15
+     }
+    },
+    "Subtitles-00000-of-00001-d183ab9fad82ab94.parquet.u16": {
+     "in_tokens": 51332722,
+     "in_docs": 7774,
+     "out_tokens": 51114875,
+     "out_docs": 7743,
+     "dropped": {
+      "short": 0,
+      "bad": 10,
+      "letters": 0,
+      "digits": 7,
+      "spaces": 0,
+      "loop": 0,
+      "dup": 0,
+      "symbols": 14
+     }
+    },
+    "social-00001-of-00002-ba73c650870cc30c.parquet.u16": {
+     "in_tokens": 55727500,
+     "in_docs": 149557,
+     "out_tokens": 49899784,
+     "out_docs": 117766,
+     "dropped": {
+      "short": 0,
+      "bad": 2,
+      "letters": 2,
+      "digits": 27350,
+      "spaces": 13,
+      "loop": 50,
+      "dup": 0,
+      "symbols": 4374
+     }
+    }
+   },
+   "in_tokens": 357181055,
+   "out_tokens": 340832921,
+   "in_docs": 390992,
+   "out_docs": 337262
+  },
+  "klassika": {
+   "files": {
+    "ruslit_corpus.jsonl.u16": {
+     "in_tokens": 39800793,
+     "in_docs": 520,
+     "out_tokens": 39297257,
+     "out_docs": 512,
+     "dropped": {
+      "short": 0,
+      "bad": 6,
+      "letters": 0,
+      "digits": 0,
+      "spaces": 0,
+      "loop": 0,
+      "dup": 0,
+      "symbols": 2
+     }
+    }
+   },
+   "in_tokens": 39800793,
+   "out_tokens": 39297257,
+   "in_docs": 520,
+   "out_docs": 512
+  },
+  "fineweb2_raw": {
+   "files": {
+    "000_00004.parquet.u16": {
+     "in_tokens": 1325289666,
+     "in_docs": 1285202,
+     "out_tokens": 1256229108,
+     "out_docs": 1185100,
+     "dropped": {
+      "short": 3,
+      "bad": 0,
+      "letters": 0,
+      "digits": 100014,
+      "spaces": 0,
+      "loop": 0,
+      "dup": 29,
+      "symbols": 56
+     }
+    },
+    "000_00005.parquet.u16": {
+     "in_tokens": 49848587,
+     "in_docs": 51200,
+     "out_tokens": 46671810,
+     "out_docs": 47301,
+     "dropped": {
+      "short": 0,
+      "bad": 0,
+      "letters": 0,
+      "digits": 3892,
+      "spaces": 0,
+      "loop": 0,
+      "dup": 2,
+      "symbols": 5
+     }
+    }
+   },
+   "in_tokens": 1375138253,
+   "out_tokens": 1302900918,
+   "in_docs": 1336402,
+   "out_docs": 1232401
+  }
+ },
+ "filters": {
+  "min_tokens": 24,
+  "bad_bytes": 0,
+  "letters_min": 0.5,
+  "digits_max": 0.12,
+  "spaces_min": 0.03,
+  "adj_dup_max": 0.3,
+  "symbols_max": 0.35,
+  "exact_dedup": true
+ },
+ "total_in_tokens": 15000992364,
+ "total_out_tokens": 13787174800,
+ "total_in_docs": 14151600,
+ "total_out_docs": 12286826,
+ "sec": 367.2,
+ "unique_docs_kept": 12286826
+}
