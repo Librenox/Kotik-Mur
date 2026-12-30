@@ -5,6 +5,8 @@
 - ⚙️ Движок инференса: [Librenox/Yingmao](https://github.com/Librenox/Yingmao)
 - 📱 Приложение Android: [Librenox/Yingmao-Mobile](https://github.com/Librenox/Yingmao-Mobile)
 - 💬 Telegram-канал: [t.me/Librenox](https://t.me/Librenox)
+- 💛 Поддержать проект: [dalink.to/librenox](https://dalink.to/librenox)
+
 
 «Котик Мур» — **конфигурируемая архитектура** (размер задаётся конфигом в `model/config.py` / `configs/`, а не зашит в код). Сейчас обучены и опубликованы две модели: **Котик Мур-150M** и **Котик Мур-1B**; новые размеры появятся по мере обучения.
 
