@@ -63,8 +63,3 @@ linear attention (Yang et al., 2024), Mamba (Gu & Dao, 2023), NSA/DSA sparse att
 Radford et al., 2019), hashed n-gram feature tables (our own design, cf. open n-gram embedding work).
 Algorithms and ideas are not copyrightable; no third-party source code was copied.
 
-## 5. Separation from the LFM-derived branch
-
-Older model artifacts of the project (Kotik v1.1, v2, v3, v4) are derived from LFM3-1.7B under
-the **LFM Open License v1.0** (Liquid AI). They are stored separately (`models/kotik-v*` in the
-kotik-v2 workspace) and are **not** part of Kotik Mur, its training pipeline, or its weights.
