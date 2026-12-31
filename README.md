@@ -5,6 +5,7 @@
 - ⚙️ Движок инференса: [Librenox/Yingmao](https://github.com/Librenox/Yingmao)
 - 📱 Приложение Android: [Librenox/Yingmao-Mobile](https://github.com/Librenox/Yingmao-Mobile)
 - 💬 Telegram-канал: [t.me/Librenox](https://t.me/Librenox)
+- 🧩 Патч для llama.cpp (архитектура `mur`) и GGUF-модели: [Librenox/Kotik-Mur-llama.cpp](https://github.com/Librenox/Kotik-Mur-llama.cpp)
 - 💛 Поддержать проект: [dalink.to/librenox](https://dalink.to/librenox)
 
 
