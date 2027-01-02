@@ -32,7 +32,7 @@ flowchart TD
 | Компонент | Реализация | Детали |
 |---|---|---|
 | **GLA (LinearRecurrent)** | `LinearRecurrent` / `chunk_gla` | causal depthwise conv1d (k=4), GELU, per-head лог-затухание `g = -softplus(W_g x + b)`, состояние `S ∈ R^{H×D×D}` — O(1) по длине; внутри чанка — батчевое внимание, между чанками — рекуррентное состояние (в текущей версии — замкнутая формула без цикла по T) |
-| **GQA (FullAttention)** | `FullAttention` | 4 слоя из 18 у Mur-1B, 24/8 голов (у 150M — 12/4), RoPE θ=1e6, QK-RMSNorm, `F.scaled_dot_product_attention` (когда доступен — FlashAttention для RDNA2) |
+| **GQA (FullAttention)** | `FullAttention` | 4 слоя из 18 у Mur-1B, 24/8 голов (у 150M — 12/4), RoPE θ=1e6, QK-RMSNorm, `F.scaled_dot_product_attention` (когда доступен — FlashAttention для AMD GPU (ROCm)) |
 | **FFN** | `SwiGLU` | `intermediate_size` 6144 у 1B, 2048 у 150M; поддержка MoE (`ffn_type="moe"`) |
 | **Нормализация** | `RMSNorm` | fused `F.rms_norm` в обучающей ветке |
 | **n-граммный PLE** | `NgramPLE` | хешированные таблицы для 2–3-грамм, добавляются к эмбеддингам; пресеты SMALL/MEDIUM/LARGE |
