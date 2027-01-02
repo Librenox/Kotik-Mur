@@ -4,7 +4,7 @@ This file lists third-party software and data used to build Kotik Mur, with thei
 Kotik Mur weights, code and tokenizer are original work of the Kotik project (see `LICENSE-MODELS.md`),
 **not** derived from any third-party model; no third-party model weights were used.
 
-Copyright (c) 2026 Librenox (проект Kotik Mur; Российская Федерация).
+Copyright (c) 2026 Медведев (Librenox) (проект Kotik Mur; Российская Федерация, г. Магадан).
 Контакт: librenox@gmail.com.
 
 Машиночитаемый манифест корпуса (источники, файлы, объёмы токенов и документов, дата сбора):
