@@ -63,3 +63,10 @@ linear attention (Yang et al., 2024), Mamba (Gu & Dao, 2023), NSA/DSA sparse att
 Radford et al., 2019), hashed n-gram feature tables (our own design, cf. open n-gram embedding work).
 Algorithms and ideas are not copyrightable; no third-party source code was copied.
 
+
+***REMOVED***
+
+***REMOVED***
+***REMOVED***
+***REMOVED***
+***REMOVED***

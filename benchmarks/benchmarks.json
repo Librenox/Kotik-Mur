@@ -1,0 +1,8 @@
+[
+  {"model": "Mur-150M", "device": "AMD GPU (ROCm)", "kind": "generate", "tok_s": 34},
+  {"model": "Mur-150M", "device": "CPU", "kind": "generate", "tok_s": 15},
+  {"model": "Mur-1B", "device": "AMD GPU (ROCm)", "kind": "generate", "tok_s": 34},
+  {"model": "Mur-3M (тест)", "device": "CPU (4 потока)", "kind": "train", "tok_s": 8289},
+  {"model": "Mur-1B", "device": "AMD GPU (ROCm)", "kind": "train", "tok_s": 1325},
+  {"model": "Mur-3M (тест)", "device": "AMD GPU (ROCm, fp32)", "kind": "train", "tok_s": 98519}
+]
