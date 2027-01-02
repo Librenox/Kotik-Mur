@@ -55,9 +55,11 @@
 
 ## Графики
 
-- `docs/assets/loss_curve.svg` — loss/val_loss по шагам обучения Mur-1B (снимок на 02.01.2027);
-- `docs/assets/tok_s.svg` — скорость обучения ток/с во времени;
-- `docs/assets/speed.svg` — скорость генерации по устройствам;
-- `docs/assets/train_speed.svg` — скорость обучения по устройствам.
+PNG 1600×700, matplotlib, шрифт DejaVu Sans (русские подписи, единицы на осях; скорости — без сглаживания, loss — скользящее среднее по 50 точкам):
 
-Скрипты: `tools/plot_charts.py` (из JSONL-лога обучения) и `tools/plot_bench.py` (из `benchmarks/benchmarks.json`).
+- [`docs/assets/loss_curve.png`](assets/loss_curve.png) — loss/val_loss по шагам обучения Mur-1B (лог `train_1b_resume10.log`, снимок на 02.01.2027);
+- [`docs/assets/tok_s.png`](assets/tok_s.png) — скорость обучения ток/с во времени;
+- [`docs/assets/speed.png`](assets/speed.png) — скорость генерации по устройствам и моделям;
+- [`docs/assets/train_speed.png`](assets/train_speed.png) — скорость обучения по устройствам и режимам.
+
+Скрипты: `tools/plot_charts.py` (из JSONL-лога обучения) и `tools/plot_bench.py` (из `benchmarks/benchmarks.json`; требуется matplotlib).

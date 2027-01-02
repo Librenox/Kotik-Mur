@@ -65,11 +65,11 @@ python3 scripts/export_ckpt_to_murpack.py ckpt_latest.pt \
 
 - **[docs/BENCHMARKS.md](docs/BENCHMARKS.md)** — сводные таблицы: семейство моделей, скорость генерации/обучения, тест Mur-3M CPU vs GPU, требования к железу.
 - **[docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)** — схема архитектуры Mur (Mermaid) и описание компонентов.
-- Графики (SVG): [loss обучения](docs/assets/loss_curve.svg), [скорость обучения](docs/assets/tok_s.svg), [скорость генерации](docs/assets/speed.svg), [скорость обучения по устройствам](docs/assets/train_speed.svg).
+- Графики (PNG 1600×700): [loss обучения](docs/assets/loss_curve.png), [скорость обучения](docs/assets/tok_s.png), [скорость генерации](docs/assets/speed.png), [скорость обучения по устройствам](docs/assets/train_speed.png).
 - `benchmarks/mur1b_ep1_vs_ep2.md` — 13 заданий (личность, математика, факты с офлайн-Википедией, объяснения, перевод, отказ по несовершеннолетним) для SFT v5 epoch 1 vs epoch 2.
 - `benchmarks/bench23_mur150m_sft.md`, `benchmarks/bench23_mur150m_final.md` — бенчмарк из 23 задач для Mur-150M.
 
-Скрипты графиков (без внешних зависимостей, чистый Python → SVG): `tools/plot_charts.py` (из JSONL-лога обучения) и `tools/plot_bench.py` (из `benchmarks/benchmarks.json`).
+Скрипты графиков (matplotlib → PNG 1600×700): `tools/plot_charts.py` (из JSONL-лога обучения) и `tools/plot_bench.py` (из `benchmarks/benchmarks.json`).
 
 ## Веса
 

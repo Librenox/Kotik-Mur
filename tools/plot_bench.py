@@ -1,48 +1,91 @@
 #!/usr/bin/env python3
-# -*- coding: utf-8 -*-
-"""Строит SVG-столбчатые диаграммы скорости из benchmarks/benchmarks.json (без зависимостей)."""
-import argparse, json, os
+"""Построение диаграмм скорости по benchmarks.json."""
+from __future__ import annotations
 
-def bar_svg(path, title, items, color='#2563eb'):
-    width, height = 900, 380
-    pad_l, pad_r, pad_t, pad_b = 70, 20, 50, 110
-    W, H = width - pad_l - pad_r, height - pad_t - pad_b
-    mx = max((v for _, v in items), default=1) or 1
-    n = max(1, len(items)); bw = W / n * 0.62
-    p = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" font-family="DejaVu Sans, Arial, sans-serif">',
-         '<rect width="100%" height="100%" fill="#ffffff"/>',
-         f'<text x="{width/2}" y="26" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f2937">{title}</text>']
-    for i in range(6):
-        gy = mx * i / 5; yy = pad_t + H * (1 - i / 5)
-        p.append(f'<line x1="{pad_l}" y1="{yy:.1f}" x2="{pad_l+W}" y2="{yy:.1f}" stroke="#e5e7eb"/>')
-        p.append(f'<text x="{pad_l-8}" y="{yy+4:.1f}" text-anchor="end" font-size="11" fill="#4b5563">{gy:.4g}</text>')
-    for i, (label, v) in enumerate(items):
-        cx = pad_l + W * (i + 0.5) / n
-        bh = H * v / mx
-        p.append(f'<rect x="{cx-bw/2:.1f}" y="{pad_t+H-bh:.1f}" width="{bw:.1f}" height="{bh:.1f}" fill="{color}" rx="3"/>')
-        p.append(f'<text x="{cx:.1f}" y="{pad_t+H-bh-6:.1f}" text-anchor="middle" font-size="12" fill="#111827">{v:g}</text>')
-        parts = label.split(' — ')
-        for j, part in enumerate(parts):
-            p.append(f'<text x="{cx:.1f}" y="{pad_t+H+16+j*14:.1f}" text-anchor="middle" font-size="11" fill="#374151">{part}</text>')
-    p.append('</svg>')
-    open(path, 'w', encoding='utf-8').write('\n'.join(p))
-    print('wrote', path)
+import argparse
+import json
+import sys
+from pathlib import Path
 
-def main():
-    ap = argparse.ArgumentParser()
-    ap.add_argument('--json', default='benchmarks/benchmarks.json')
-    ap.add_argument('--out-dir', default='docs/assets')
-    a = ap.parse_args()
-    os.makedirs(a.out_dir, exist_ok=True)
-    data = json.load(open(a.json, encoding='utf-8'))
-    for kind, title, color, fn in [('generate', 'Скорость генерации (ток/с)', '#2563eb', 'speed.svg'),
-                                   ('train', 'Скорость обучения (ток/с, лог-шкала)', '#059669', 'train_speed.svg')]:
-        items = [(f"{d['model']} — {d['device']}", d['tok_s']) for d in data if d.get('kind') == kind]
-        if kind == 'train':
-            # для наглядности показываем значения как есть (масштаб линейный)
-            pass
-        if items:
-            bar_svg(os.path.join(a.out_dir, fn), title, items, color)
+import matplotlib
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt
+import numpy as np
 
-if __name__ == '__main__':
-    main()
+
+def load_benchmarks(path: Path) -> list[dict]:
+    if not path.is_file():
+        raise FileNotFoundError(f"Файл замеров не найден: {path}")
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except json.JSONDecodeError as exc:
+        raise ValueError(f"Некорректный JSON в {path}: {exc}") from exc
+    if not isinstance(data, list):
+        raise ValueError("Ожидался JSON-массив объектов.")
+    result = []
+    for index, row in enumerate(data):
+        if not isinstance(row, dict):
+            print(f"Предупреждение: элемент {index} пропущен (не объект).", file=sys.stderr)
+            continue
+        try:
+            model = str(row["model"])
+            device = str(row["device"])
+            value = float(row["tok_s"])
+            kind = str(row["kind"]).lower()
+        except (KeyError, TypeError, ValueError):
+            print(f"Предупреждение: элемент {index} пропущен (неполные поля).", file=sys.stderr)
+            continue
+        if kind not in {"generate", "train"} or not np.isfinite(value) or value < 0:
+            print(f"Предупреждение: элемент {index} пропущен (неверные данные).", file=sys.stderr)
+            continue
+        result.append({"model": model, "device": device, "tok_s": value, "kind": kind})
+    if not result:
+        raise ValueError("В benchmarks.json нет корректных записей.")
+    return result
+
+
+def plot_kind(data: list[dict], kind: str, output: Path, title: str) -> None:
+    selected = [x for x in data if x["kind"] == kind]
+    fig, ax = plt.subplots(figsize=(16, 7))
+    if not selected:
+        ax.text(0.5, 0.5, "Нет данных для построения", ha="center", va="center",
+                transform=ax.transAxes)
+        ax.set_axis_off()
+    else:
+        labels = [f'{x["model"]}\n{x["device"]}' for x in selected]
+        values = [x["tok_s"] for x in selected]
+        bars = ax.bar(np.arange(len(values)), values)
+        ax.set_xticks(np.arange(len(labels)), labels, rotation=0)
+        ax.set_ylabel("Скорость, ток/с")
+        ax.grid(axis="y", alpha=0.25)
+        ax.set_axisbelow(True)
+        ax.bar_label(bars, labels=[f"{v:,.0f}".replace(",", " ") for v in values], padding=3)
+    ax.set_title(title)
+    fig.tight_layout()
+    fig.savefig(output, dpi=100)
+    plt.close(fig)
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--benchmarks", type=Path, default=Path("benchmarks.json"),
+                        help="JSON-файл с массивом замеров")
+    parser.add_argument("--out-dir", type=Path, default=Path("docs/assets"),
+                        help="Каталог для PNG-диаграмм")
+    args = parser.parse_args()
+    try:
+        data = load_benchmarks(args.benchmarks)
+        args.out_dir.mkdir(parents=True, exist_ok=True)
+        speed = args.out_dir / "speed.png"
+        train = args.out_dir / "train_speed.png"
+        plot_kind(data, "generate", speed, "Скорость генерации")
+        plot_kind(data, "train", train, "Скорость обучения")
+    except (OSError, ValueError) as exc:
+        print(f"Ошибка: {exc}", file=sys.stderr)
+        return 1
+    print(f"Готово: {speed} и {train}")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
