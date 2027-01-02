@@ -35,7 +35,6 @@
 
 - Железо: локальная AMD GPU (ROCm);
 - fp16, micro-batch 4 × grad-accum 2 × seq 1024 = 8192 токенов/шаг;
-- ***REMOVED***
 - скорость 1310–1340 ток/с, val_loss ~5,295 (снижается);
 - градиентный чекпоинтинг с пропуском слоёв `{0, 2, 5, 8, 11, 14}`, fused RMSNorm, ручной causal depthwise conv1d, chunked CE;
 - корпус: `corpus_clean` (ruwiki, ruwikisource, taiga_proza/poeziya/zhurnaly, klassika, FineWeb-2 rus_Cyrl, SimpleWiki) — см. `corpus_manifest.json`.

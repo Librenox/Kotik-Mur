@@ -63,7 +63,7 @@ python3 scripts/export_ckpt_to_murpack.py ckpt_latest.pt \
 
 ## Тесты и бенчмарки
 
-- **[docs/BENCHMARKS.md](docs/BENCHMARKS.md)** — сводные таблицы: семейство моделей, скорость генерации/обучения, тест Mur-3M CPU vs GPU, требования к железу.
+- **[docs/BENCHMARKS.md](docs/BENCHMARKS.md)** — сводные таблицы: семейство моделей, тест Mur-3M CPU vs GPU, требования к железу, условия обучения Mur-1B.
 - **[docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)** — схема архитектуры Mur (Mermaid) и описание компонентов.
 - Графики (PNG 1600×700): [loss обучения](docs/assets/loss_curve.png), [скорость обучения](docs/assets/tok_s.png), [скорость генерации](docs/assets/speed.png), [скорость обучения по устройствам](docs/assets/train_speed.png).
 - `benchmarks/mur1b_ep1_vs_ep2.md` — 13 заданий (личность, математика, факты с офлайн-Википедией, объяснения, перевод, отказ по несовершеннолетним) для SFT v5 epoch 1 vs epoch 2.

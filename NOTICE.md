@@ -5,7 +5,7 @@ Kotik Mur weights, code and tokenizer are original work of the Kotik project (se
 **not** derived from any third-party model; no third-party model weights were used.
 
 Copyright (c) 2026 Librenox (проект Kotik Mur; Российская Федерация).
-Контакт: librenox@gmail.com; .
+Контакт: librenox@gmail.com.
 
 Машиночитаемый манифест корпуса (источники, файлы, объёмы токенов и документов, дата сбора):
 [`corpus_manifest.json`](corpus_manifest.json).
