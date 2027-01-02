@@ -46,13 +46,6 @@ license texts and copyright notices.
 Наш токенизатор обучен на ~0.5B символов из ruwiki, ruwikisource, FineWeb-2 и SimpleWiki
 (лицензии указаны выше).
 
-***REMOVED***
-
-***REMOVED***
-|---|---|---|
-***REMOVED***
-***REMOVED***
-
 ## 3. Prior art (ideas only; implementations are our own)
 
 Transformer (Vaswani et al., 2017), RMSNorm (Zhang & Sennrich, 2019), RoPE (Su et al., 2021),
@@ -62,11 +55,3 @@ linear attention (Yang et al., 2024), Mamba (Gu & Dao, 2023), NSA/DSA sparse att
 (DeepSeek, 2024-2025), Hyper-Connections (Zhu et al., 2024), byte-level BPE (Sennrich et al., 2016;
 Radford et al., 2019), hashed n-gram feature tables (our own design, cf. open n-gram embedding work).
 Algorithms and ideas are not copyrightable; no third-party source code was copied.
-
-
-***REMOVED***
-
-***REMOVED***
-***REMOVED***
-***REMOVED***
-***REMOVED***
